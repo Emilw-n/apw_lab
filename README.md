@@ -15,6 +15,12 @@ Open a terminal in this folder and run:
 bash setup.sh
 ```
 
+On Windows PowerShell, run:
+
+```powershell
+.\setup.ps1
+```
+
 The script:
 - creates a virtual environment in `.venv`
 - installs all required packages (numpy, pandas, polars, matplotlib and more)
