@@ -1,5 +1,11 @@
 # Workshop: trading strategies
 
+# Denna workshop så testade vi tre tradingstrategier på data, mean reversion, trend och pairs trading. Vi tränade och utvärderade (på olik data då). 
+# Resultatet blev att mean reversion fungerade dåligt, men trend fungerade bra.
+
+
+
+
 ## What you need first
 
 1. **Python 3.10 or newer:** https://www.python.org/downloads/
