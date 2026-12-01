@@ -1,7 +1,9 @@
 # Workshop: trading strategies
 
 # Denna workshop så testade vi tre tradingstrategier på data, mean reversion, trend och pairs trading. Vi tränade och utvärderade (på olik data då). 
-# Resultatet blev att mean reversion fungerade dåligt, men trend fungerade bra.
+# Resultatet blev att mean reversion fungerade dåligt, men trend fungerade bra. Mean reversion såg okej ut på träningsdatan men föll ihop på testdatan (Sharpe ca -1.1), så den var bara överanpassad.
+
+# Idéer till slutprojekt. Testa en trendstrategi på riktiga index, t.ex. OMXS30, och jämföra med att bara köpa och hålla.
 
 
 
