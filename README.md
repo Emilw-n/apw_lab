@@ -27,7 +27,10 @@ Notebooken ligger i [`monte_carlo/`](monte_carlo/)
 
 ## Sammanfattning
 
-*(skrivs)*
+Denna workshop så gick vi igenom Monte Carlo, alltså att man skattar ett väntevärde genom att ta medelvärdet av massa slumpdragningar. Felet minskar som 1/√n, så man behöver 100 gånger fler dragningar för att få 10 gånger mindre fel.
+Först skattade vi pi genom att slumpa punkter i en kvadrat och kolla hur många som hamnade i kvartscirkeln, det gav ca 3.14 med 100 000 punkter.
+Sen prissatte vi en köpoption genom att simulera slutkursen med GBM. Monte Carlo gav ca 7.12 och Black–Scholes ger 7.13, så det stämde bra.
+Sist körde vi ett partikelfilter för att följa ett dolt tillstånd från brusiga mätningar, och jämförde med Kalmanfiltret som är det exakta svaret när modellen är linjär. Partikelfiltret hamnade nära Kalman.
 
 ## Modell till slutprojektet
 
