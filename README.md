@@ -3,7 +3,7 @@
 | Föreläsning | Notebook |
 |---|---|
 | Förra: tradingstrategier | [`trading.ipynb`](trading.ipynb) |
-| Nuvarande: CAPM, beta och Fama–French | [`capm/capm_linreg.ipynb`](capm/capm_linreg.ipynb) |
+| Nuvarande: Monte Carlo | [`monte_carlo/apw3_live.ipynb`](monte_carlo/apw3_live.ipynb) |
 
 ---
 
@@ -25,19 +25,20 @@ Att kombinera topp 5 istället för att bara ta den bästa gav ett stabilare res
 
 ---
 
-# Nuvarande föreläsning: CAPM, beta och Fama–French
+# Nuvarande föreläsning: Monte Carlo
 
-Månadsavkastning för Apple (AAPL), JPMorgan (JPM) och marknaden, feb 2015 – dec 2025. Vi skattar beta med linjär regression (OLS), testar CAPM:s krav att alfa är noll och undersöker om Fama–French-faktorerna storlek och värde förklarar mer av avkastningen.
-
-Notebooken ligger i [`capm/`](capm/) och läser datan från `capm/data/`. Öppna den från mappen `capm`, så att sökvägarna stämmer. Den behöver även `scipy` (`pip install scipy` i `.venv`).
+Notebooken ligger i [`monte_carlo/`](monte_carlo/). Den behöver även `scipy` (`pip install scipy` i `.venv`).
 
 ## Sammanfattning
 
 *(skrivs)*
 
-## Idéer till slutprojekt
+## Modell till slutprojektet
 
-*(skrivs)*
+Jag tänker använda ett Kalmanfilter.
+Priserna är brusiga, men under bruset finns en dold trend, och det är precis det ett Kalmanfilter skattar. Förra föreläsningen var det trend som fungerade, så då är det rimligt att försöka mäta trenden bättre istället för att bara summera gamla avkastningar.
+Filtret använder bara data fram till idag, så det blir ingen look-ahead. Signalen blir också jämnare, vilket betyder färre affärer och lägre trading-kostnader.
+Jag tar Kalman och inte partikelfiltret, eftersom modellen är linjär. Då ger Kalman det exakta svaret och är mycket snabbare, och partikelfiltret gav ungefär samma resultat i notebooken.
 
 ---
 
