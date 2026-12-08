@@ -7,9 +7,8 @@
 
 ---
 
-# Förra föreläsningen: tradingstrategier
 
-## Sammanfattning
+## workshop trading strategier
 
 Denna workshop så testade vi tre tradingstrategier på data, mean reversion, trend och pairs trading. Vi tränade och utvärderade (på olik data då).
 Resultatet blev att mean reversion fungerade dåligt, men trend fungerade bra.
@@ -18,16 +17,13 @@ Mean reversion såg okej ut på träningsdatan men föll ihop på testdatan (Sha
 Pairs trading fungerade inte heller när man satsade på att paren skulle gå ihop igen, men när man vände på det och följde trenden i paret blev det bra.
 Att kombinera topp 5 istället för att bara ta den bästa gav ett stabilare resultat. Trend och pair trend ihop gav en Sharpe på ca 1 på testdatan.
 
-## Idéer till slutprojekt
-
 - Testa en trendstrategi på riktiga index, t.ex. OMXS30, och jämföra med att bara köpa och hålla.
 - Pairs trading på svenska aktier som rör sig lika, t.ex. storbankerna.
 
----
 
-# Nuvarande föreläsning: Monte Carlo
+## Nuvarande föreläsning: Monte Carlo
 
-Notebooken ligger i [`monte_carlo/`](monte_carlo/). Den behöver även `scipy` (`pip install scipy` i `.venv`).
+Notebooken ligger i [`monte_carlo/`](monte_carlo/)
 
 ## Sammanfattning
 
